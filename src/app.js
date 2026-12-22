@@ -78,4 +78,8 @@ app.get('/payment', (req,res)=>{
 
 app.listen(port,()=>{
     console.log("Server Is Running At http://localhost:3000/")
-})    
+})
+
+
+// npm install
+// npm start
